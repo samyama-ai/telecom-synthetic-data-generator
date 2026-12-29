@@ -8,7 +8,9 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 PY="${PYTHON:-python3}"
-ZOO_URL="https://raw.githubusercontent.com/mroughan/InternetTopologyZoo/master/graphml"
+# Pinned to a Topology Zoo commit, so an upstream edit cannot break the reproducer.
+ZOO_COMMIT="0965a35e7e3fec2cdbe679d3ab5864abfe852951"
+ZOO_URL="https://raw.githubusercontent.com/mroughan/InternetTopologyZoo/$ZOO_COMMIT/graphml"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 export PYTHONPATH="$PWD/src" PYTHONDONTWRITEBYTECODE=1

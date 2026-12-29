@@ -31,7 +31,8 @@ It:
    Abilene backbone and the vocabulary builds under `tests/fixtures/ontology-build/`. A
    changed input stops the run before anything is generated;
 2. downloads the GÉANT 2012 and Cogentco backbones from the Topology Zoo repository
-   (`github.com/mroughan/InternetTopologyZoo`) and checks them against `SHA256SUMS`;
+   (`github.com/mroughan/InternetTopologyZoo`, pinned to commit `0965a35`) and checks them
+   against `SHA256SUMS`;
 3. generates and validates 21 datasets with `sdg generate` and `sdg validate`:
    `configs/telecom/small.yaml` and `large.yaml` on GÉANT at seed 20261019, the five
    one-knob ablations (`--set`) of `small.yaml`, and `small.yaml` on three backbones at
