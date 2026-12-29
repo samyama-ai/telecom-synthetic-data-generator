@@ -1,0 +1,165 @@
+{
+ "ablation_earliest_critical_top1_delta": {
+  "no_background": 0.0,
+  "no_clock_skew": 0.0,
+  "no_misgrouping": 0.05,
+  "no_missing_alarms": 0.15,
+  "no_neighbour_alarms": 0.0
+ },
+ "geant_large_n200": {
+  "eval_incidents_scored": 200,
+  "rules": {
+   "earliest_critical": {
+    "top1": 0.65,
+    "top3": 0.65
+   },
+   "most_alarmed": {
+    "top1": 0.375,
+    "top3": 0.535
+   },
+   "most_recent_change": {
+    "top1": 0.18,
+    "top3": 0.2
+   },
+   "random_alarmed": {
+    "top1": 0.285,
+    "top3": 0.545
+   }
+  },
+  "rules_top1_by_fault_type": {
+   "card_failure": {
+    "earliest_critical": 0.725,
+    "most_alarmed": 0.4,
+    "most_recent_change": 0.15,
+    "random_alarmed": 0.325
+   },
+   "config_change": {
+    "earliest_critical": 0.905,
+    "most_alarmed": 0.476,
+    "most_recent_change": 0.952,
+    "random_alarmed": 0.238
+   },
+   "device_failure": {
+    "earliest_critical": 0.0,
+    "most_alarmed": 0.0,
+    "most_recent_change": 0.062,
+    "random_alarmed": 0.0
+   },
+   "fibre_cut": {
+    "earliest_critical": 0.825,
+    "most_alarmed": 0.775,
+    "most_recent_change": 0.15,
+    "random_alarmed": 0.6
+   },
+   "port_failure": {
+    "earliest_critical": 0.688,
+    "most_alarmed": 0.312,
+    "most_recent_change": 0.062,
+    "random_alarmed": 0.312
+   },
+   "power_loss": {
+    "earliest_critical": 0.0,
+    "most_alarmed": 0.0,
+    "most_recent_change": 0.0,
+    "random_alarmed": 0.0
+   },
+   "software_crash": {
+    "earliest_critical": 0.696,
+    "most_alarmed": 0.13,
+    "most_recent_change": 0.0,
+    "random_alarmed": 0.0
+   }
+  }
+ },
+ "geant_small_n40": {
+  "dataset": {
+   "alarm_types_used": 4,
+   "alarms_cleared": 1414,
+   "alarms_per_fault": {
+    "max": 103,
+    "median": 3.0,
+    "p90": 41.1
+   },
+   "alarms_raised": 1572,
+   "background_share": 0.471,
+   "conformance_errors": 0,
+   "edges": 14793,
+   "eval_incidents_scored": 40,
+   "fault_types": 7,
+   "faults_eval": 40,
+   "faults_history": 30,
+   "faults_total": 70,
+   "faults_whose_root_raised_an_alarm": 48,
+   "labels_bound": 11,
+   "nodes": 11659,
+   "output_sha256": {
+    "alarms.stream.jsonl": "35051b144eed29975bcec4a24459ece71818537e2245e136959de0f2c66ef528",
+    "edges.jsonl": "8f886692aad07d7552d383d2bb4efe4386a720192c627f9edc59f2089c391429",
+    "ground_truth.jsonl": "4c2d85ca0f6073d00fcde90aa2fe3d040f526eb90f70a095844f18d78d2a9b9a",
+    "nodes.jsonl": "b3e987ec8205e18ab25a052bfce9b2c9b9e14a43e9aa8e26b617f13a3c1567a1"
+   },
+   "probable_causes_used": 21,
+   "severities_used": 4,
+   "synthetic_share": 0.9948
+  },
+  "rules": {
+   "earliest_critical": {
+    "top1": 0.625,
+    "top3": 0.625
+   },
+   "most_alarmed": {
+    "top1": 0.25,
+    "top3": 0.475
+   },
+   "most_recent_change": {
+    "top1": 0.225,
+    "top3": 0.225
+   },
+   "random_alarmed": {
+    "top1": 0.225,
+    "top3": 0.425
+   }
+  }
+ },
+ "sweep_earliest_critical_top1": {
+  "Abilene": {
+   "max": 0.7,
+   "mean": 0.62,
+   "min": 0.575,
+   "per_seed": {
+    "20261019": 0.7,
+    "20261020": 0.6,
+    "20261021": 0.575,
+    "20261022": 0.6,
+    "20261023": 0.625
+   },
+   "sd": 0.048
+  },
+  "Cogentco": {
+   "max": 0.65,
+   "mean": 0.595,
+   "min": 0.525,
+   "per_seed": {
+    "20261019": 0.65,
+    "20261020": 0.525,
+    "20261021": 0.575,
+    "20261022": 0.575,
+    "20261023": 0.65
+   },
+   "sd": 0.054
+  },
+  "Geant2012": {
+   "max": 0.625,
+   "mean": 0.585,
+   "min": 0.55,
+   "per_seed": {
+    "20261019": 0.625,
+    "20261020": 0.55,
+    "20261021": 0.575,
+    "20261022": 0.625,
+    "20261023": 0.55
+   },
+   "sd": 0.038
+  }
+ }
+}
